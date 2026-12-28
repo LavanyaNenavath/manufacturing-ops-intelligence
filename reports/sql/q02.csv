@@ -1,0 +1,6 @@
+production_line,records,downtime_minutes,minutes_per_record
+Rolling Line,4328,348683,80.56
+Cut-to-Length Line,4122,249333,60.49
+Pickling Line,3552,177960,50.1
+Slitting Line,3994,180740,45.25
+Finishing Line,3969,79613,20.06

@@ -1,0 +1,4 @@
+shift,records,planned_qty,net_output_qty,scrap_qty,downtime_minutes,downtime_records,mean_reported_efficiency_pct,attainment_pct,scrap_pct,avg_downtime_per_record_min
+A,7079,10673829,10389222,284607,366551,6959,96.3911,97.3336,2.6664,51.7801
+B,6563,9839169,9575675,263494,338971,6446,94.4859,97.322,2.678,51.6488
+C,6323,9532078,9280077,252001,330807,6197,92.5315,97.3563,2.6437,52.318

@@ -1,0 +1,11 @@
+{
+  "production_records": 19965,
+  "planned_qty": 30045076,
+  "net_output_qty": 29244974,
+  "scrap_qty": 800102,
+  "weighted_attainment_pct": 97.337,
+  "weighted_scrap_pct": 2.663,
+  "downtime_hours": 17272.15,
+  "downtime_minutes": 1036329,
+  "mean_reported_efficiency_pct": 94.5424
+}

@@ -1,0 +1,36 @@
+production_id,date,production_line,shift,machine_id,operator_id,product,planned_qty,produced_qty,scrap_qty,downtime_minutes,downtime_reason,efficiency_percent,scrap_rate_percent,source_row,operator_missing,rejection_reason
+PRD02188,2025-08-29,Cut-to-Length Line,C,MC011,OP005,HR Coil,1528,-25,37,44,Scheduled Maintenance,93.3,2.42,2189,False,Invalid quantity/date/product
+PRD04278,2025-11-14,Rolling Line,C,MC003,OP028,GP Coil,2307,-2,19,70,Material Shortage,92.5,0.82,4279,False,Invalid quantity/date/product
+PRD06866,2025-05-06,Finishing Line,B,MC009,OP028,Steel Strip,2281,-41,110,17,Tool Change,94.7,4.82,6867,False,Invalid quantity/date/product
+PRD02094,2025-04-08,Finishing Line,A,MC015,OP016,Steel Plate,611,593,18,24,Power Failure,97.2,2.95,10351,False,Duplicate production ID
+PRD05937,2025-09-25,Finishing Line,A,MC002,OP003,Steel Strip,1214,1160,54,10,Quality Inspection,97.0,4.45,10738,False,Duplicate production ID
+PRD11253,2025-07-03,Cut-to-Length Line,A,MC018,OP026,GP Coil,1269,-47,39,57,Power Failure,95.6,3.07,11254,False,Invalid quantity/date/product
+PRD02029,2025-08-05,Finishing Line,B,MC006,OP022,CR Sheet,991,970,21,16,Power Failure,92.2,2.12,11420,False,Duplicate production ID
+PRD01649,2025-06-04,Rolling Line,A,MC019,OP027,CR Coil,1601,1593,8,59,Scheduled Maintenance,95.4,0.5,12437,False,Duplicate production ID
+PRD02590,2025-06-13,Slitting Line,B,MC008,OP006,CR Sheet,2479,2437,42,45,Power Failure,93.9,1.69,12538,False,Duplicate production ID
+PRD05903,2025-07-23,Rolling Line,B,MC019,OP028,HR Coil,2182,2141,41,94,Material Shortage,96.4,1.88,12729,False,Duplicate production ID
+PRD02151,2025-05-04,Pickling Line,A,MC010,OP029,Steel Plate,1457,1407,50,34,Tool Change,95.1,3.43,12929,False,Duplicate production ID
+PRD04024,2025-06-09,Cut-to-Length Line,B,MC014,OP024,Steel Plate,1234,1193,41,43,Power Failure,93.9,3.32,13037,False,Duplicate production ID
+PRD00455,2025-08-25,Slitting Line,B,MC009,OP002,Steel Plate,1448,1421,27,40,Quality Inspection,92.8,1.86,13115,False,Duplicate production ID
+PRD08199,2025-04-02,Slitting Line,C,MC017,OP017,CR Coil,588,584,4,58,Quality Inspection,95.7,0.68,14199,False,Duplicate production ID
+PRD07825,2025-10-27,Slitting Line,C,MC018,OP010,HR Sheet,1234,1227,7,57,Quality Inspection,91.9,0.57,14398,False,Duplicate production ID
+PRD02924,2025-10-21,Pickling Line,B,MC012,OP001,GP Coil,1803,1758,45,30,Material Shortage,92.8,2.5,14866,False,Duplicate production ID
+PRD15885,2025-03-28,Slitting Line,A,MC010,OP015,HR Sheet,1028,-7,22,62,Tool Change,95.9,2.14,15886,False,Invalid quantity/date/product
+PRD01523,2025-05-26,Finishing Line,A,MC013,OP013,GP Coil,674,660,14,40,Tool Change,95.8,2.08,16000,False,Duplicate production ID
+PRD03273,2025-05-07,Slitting Line,C,MC018,Unknown,CR Sheet,2094,2038,56,49,Mechanical Failure,93.8,2.67,16129,True,Duplicate production ID
+PRD00290,2025-06-02,Cut-to-Length Line,C,MC001,OP004,CR Sheet,1125,1097,28,105,Tool Change,95.9,2.49,16330,False,Duplicate production ID
+PRD02983,2025-09-16,Finishing Line,B,MC001,OP025,HR Coil,859,839,20,20,Quality Inspection,93.7,2.33,16334,False,Duplicate production ID
+PRD07873,2025-01-11,Rolling Line,C,MC006,OP008,HR Sheet,2462,2364,98,109,Quality Inspection,87.7,3.98,16580,False,Duplicate production ID
+PRD04474,2025-05-19,Finishing Line,C,MC015,OP020,GP Coil,1656,1620,36,20,Power Failure,97.6,2.17,17061,False,Duplicate production ID
+PRD02384,2025-03-14,Finishing Line,A,MC002,OP004,Steel Plate,1369,1297,72,35,Material Shortage,94.4,5.26,17157,False,Duplicate production ID
+PRD09172,2025-12-26,Cut-to-Length Line,B,MC017,OP024,HR Coil,731,715,16,98,Material Shortage,93.9,2.19,17353,False,Duplicate production ID
+PRD01859,2025-09-08,Pickling Line,C,MC015,OP010,CR Coil,1109,1084,25,49,Mechanical Failure,92.9,2.25,17390,False,Duplicate production ID
+PRD03249,2025-09-02,Finishing Line,C,MC010,OP001,HR Sheet,941,907,34,0,Mechanical Failure,90.5,3.61,18086,False,Duplicate production ID
+PRD03155,2025-05-05,Slitting Line,B,MC020,OP017,CR Sheet,1665,1616,49,26,Material Shortage,94.2,2.94,18124,False,Duplicate production ID
+PRD01508,2025-09-02,Pickling Line,A,MC008,OP011,HR Sheet,1814,1765,49,57,Scheduled Maintenance,92.3,2.7,18501,False,Duplicate production ID
+PRD07012,2025-03-09,Finishing Line,B,MC020,OP011,GI Sheet,1256,1206,50,13,Material Shortage,93.7,3.98,18606,False,Duplicate production ID
+PRD03509,2025-03-11,Finishing Line,A,MC010,OP006,GI Sheet,2122,2063,59,18,Quality Inspection,99.0,2.78,18657,False,Duplicate production ID
+PRD02439,2025-02-25,Slitting Line,A,MC001,OP029,HR Sheet,1788,1757,31,56,Power Failure,95.3,1.73,18679,False,Duplicate production ID
+PRD08601,2025-09-10,Finishing Line,B,MC019,OP011,GI Sheet,1268,1218,50,35,Scheduled Maintenance,93.5,3.94,18905,False,Duplicate production ID
+PRD08314,2025-12-18,Finishing Line,B,MC015,OP019,GI Sheet,1865,1811,54,18,Material Shortage,92.6,2.9,19702,False,Duplicate production ID
+PRD02260,2025-01-19,Pickling Line,A,MC012,OP008,GP Coil,1865,1831,34,32,Material Shortage,97.6,1.82,19918,False,Duplicate production ID

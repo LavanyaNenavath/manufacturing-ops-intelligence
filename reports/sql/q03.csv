@@ -1,0 +1,7 @@
+downtime_reason,records,minutes,share_pct,cumulative_share_pct
+Mechanical Failure,4716,249822,24.11,24.11
+Tool Change,3579,190076,18.34,42.45
+Quality Inspection,3473,182987,17.66,60.1
+Material Shortage,3156,165470,15.97,76.07
+Scheduled Maintenance,2371,126821,12.24,88.31
+Power Failure,2307,121153,11.69,100.0

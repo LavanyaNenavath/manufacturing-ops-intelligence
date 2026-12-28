@@ -1,0 +1,15 @@
+{
+  "raw_rows": 20000,
+  "raw_columns": 14,
+  "raw_exact_duplicates": 28,
+  "duplicate_id_rows_removed": 30,
+  "invalid_nonduplicate_rows_removed": 5,
+  "accepted_rows": 19965,
+  "quarantined_rows": 35,
+  "missing_operator_ids_raw": 150,
+  "missing_operator_ids_accepted": 149,
+  "zero_downtime_records": 363,
+  "scrap_equals_plan_gap_records": 19965,
+  "date_min": "2025-01-01",
+  "date_max": "2025-12-31"
+}
