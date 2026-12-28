@@ -32,8 +32,9 @@ Raw CSV → Python quality audit → clean and quarantined CSVs → SQL question
 | [reports](reports/) | Actual results, audit, SQL outputs, report and dashboard |
 | [excel](excel/) | New Excel scorecard, charts and editable scenario |
 | [powerbi](powerbi/) | New theme and DAX rebuild guide |
-| [reference](reference/) | Original Excel and PBIX clearly marked as upstream reference |
 | [tests](tests/) | Automated regression checks |
+
+The original Excel and Power BI files are retained locally for learning and are not included in the current repository files.
 
 ## Run locally
 
