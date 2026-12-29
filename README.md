@@ -73,6 +73,3 @@ Follow [the Power BI build guide](powerbi/BUILD_GUIDE.md) to recreate the revise
 
 Read [the business report](reports/INSIGHTS.md) and [the interview guide](LEARNING_GUIDE.md) for detail.
 
-## Attribution and license
-
-Adapted from [Harshal Dabhire's Manufacturing Production Analysis](https://github.com/harshaldabhire/Manufacturing-Production-Analysis), revision 476218e2a18add9166b3c5b24fd95ee3bd437ccd. The original MIT license and copyright are retained in [LICENSE](LICENSE). The raw synthetic dataset, generator, reference Excel workbook, and reference PBIX are upstream material; new pipeline, SQL questions, notebook, Excel scorecard, visual report and documentation are AI-assisted portfolio adaptations prepared for Lavanya. Verify and understand the implementation before discussing personal contributions.
