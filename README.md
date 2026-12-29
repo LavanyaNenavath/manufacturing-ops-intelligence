@@ -60,9 +60,21 @@ Then open [the notebook](notebooks/manufacturing_ops_intelligence.ipynb), select
 ### Excel
 Open [the new Excel scorecard](excel/manufacturing_scorecard.xlsx). Change the yellow reduction assumption in Dashboard!J8 (0–100%) to see scenario savings change. The Inputs sheet holds auditable aggregate totals from the generated CSV reports, not raw data. Use the [Excel guide](excel/README.md) to refresh them. The original pivot/slicer workbook is available as an upstream reference.
 
-### Power BI
-Follow [the Power BI build guide](powerbi/BUILD_GUIDE.md) to recreate the revised dashboard in Power BI Desktop using the cleaned CSV and custom theme. The original PBIX is included as an **unchanged** reference and uses the source project's metric definitions, not the revised definitions.
+### Power BI Dashboard
 
+An interactive Power BI report built using the cleaned manufacturing dataset.
+
+- 4 KPI cards
+- 3 analytical charts
+- 2 interactive filters
+- DAX measures for production performance
+
+[Download Power BI Report](powerbi/manufacturing_ops_intelligence.pbix)
+
+Open the downloaded file in Power BI Desktop.
+To refresh the data, update the local CSV source path if needed.
+
+Adapted from [Manufacturing Production Analysis](https://github.com/harshaldabhire/Manufacturing-Production-Analysis) under the MIT license.
 ## Analytical limits
 
 - The dataset is simulated; findings are an analytical exercise, not evidence concerning an actual factory.
